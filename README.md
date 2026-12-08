@@ -1,503 +1,237 @@
-# 🌐 Soluciones Integrales JB
+<a id="inicio"></a>
 
+<div align="center">
 
-<p align="center">
-  <strong>Plataforma web corporativa Full Stack con integración de Inteligencia Artificial</strong>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/readme/banner-light.svg">
+  <img alt="Soluciones Integrales JB — Plataforma web corporativa" src="docs/readme/banner-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-AI-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vercel-Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
+<br>
 
----
+<a href="https://solucionesintegralesjb.com/"><img alt="Sitio de la empresa" src="docs/readme/badges/sitio.svg" height="40"></a>
+<a href="#ejecutar-en-local"><img alt="Instalar en local" src="docs/readme/badges/instalar.svg" height="40"></a>
 
-## 📌 Descripción
+<br>
 
-**Soluciones Integrales JB** es una plataforma web corporativa desarrollada para presentar los servicios, información institucional y soluciones tecnológicas de la empresa.
+<img alt="React 19" src="docs/readme/badges/react.svg" height="26">
+<img alt="TypeScript" src="docs/readme/badges/typescript.svg" height="26">
+<img alt="Vite 7" src="docs/readme/badges/vite.svg" height="26">
+<img alt="Express 5" src="docs/readme/badges/express.svg" height="26">
+<img alt="MySQL" src="docs/readme/badges/mysql.svg" height="26">
+<img alt="Ollama, IA local" src="docs/readme/badges/ollama.svg" height="26">
+<img alt="Vercel" src="docs/readme/badges/vercel.svg" height="26">
 
-El proyecto fue desarrollado como una aplicación **Full Stack**, combinando un frontend moderno construido con **React + TypeScript + Vite**, un backend basado en **Node.js + Express**, integración con **MySQL** y funcionalidades de **Inteligencia Artificial mediante Ollama**.
+<br><br>
 
-La aplicación está diseñada para ofrecer una experiencia moderna, responsive e interactiva, incorporando navegación por rutas, componentes reutilizables, animaciones, carruseles, integración de servicios y un asistente virtual.
+**Sitio web corporativo de [Soluciones Integrales JB S.A.C.](https://solucionesintegralesjb.com/)** — *Tu mejor opción tecnológica.*<br>
+Presenta a la empresa, sus 17 líneas de servicio y su catálogo de productos,<br>
+con un asistente virtual que responde a los visitantes usando un modelo de IA local.
 
----
+<sub>[Funciones](#funciones) · [Asistente con IA](#asistente) · [Arquitectura](#arquitectura) · [Tecnologías](#tecnologias) · [Instalación](#ejecutar-en-local) · [API](#api) · [Seguridad](#seguridad) · [Equipo](#equipo)</sub>
 
-## 🚀 Características principales
+</div>
 
-### 🌐 Plataforma corporativa
+<br>
 
-* Presentación de la empresa y su propuesta de valor.
-* Secciones institucionales.
-* Información del equipo.
-* Presentación de servicios.
-* Sección de contacto.
-* Navegación mediante rutas.
-* Diseño responsive para diferentes dispositivos.
+<a id="funciones"></a>
 
-### 🧩 Interfaz y experiencia de usuario
+## ✨ Funciones
 
-* Componentes reutilizables.
-* Animaciones e interacciones.
-* Carruseles.
-* Galerías visuales.
-* Botones de navegación.
-* Navegación fluida entre páginas.
-* Elementos visuales interactivos.
-* Diseño orientado a una experiencia moderna.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🏢 Servicios representados
+**🏢 Institucional**
+- Inicio con carrusel de soluciones destacadas
+- Quiénes somos, nuestra historia y organigrama
+- Nuestro equipo, convenios y comunidad activa
+- Auditorías y política de privacidad
 
-La plataforma incluye diferentes áreas de servicio, entre ellas:
+</td>
+<td width="50%" valign="top">
 
-* Desarrollo de sitios web.
-* Desarrollo de software.
-* Soporte técnico.
-* Redes e infraestructura.
-* Seguridad informática.
-* Tecnología en seguridad.
-* Consultoría TI.
-* Consultoría empresarial.
-* Consultoría educativa.
-* Facturación electrónica.
-* Hosting y dominios.
-* Posicionamiento SEO.
-* Social Media.
-* Gráfica publicitaria.
-* Merchandising.
-* Instalaciones eléctricas.
-* Refrigeración industrial.
+**🛠️ Servicios (17 páginas)**
+- Desarrollo de software y de sitios web
+- Soporte técnico, redes e infraestructura
+- Seguridad informática y tecnología en seguridad
+- Consultoría TI, empresarial y educativa
+- Facturación electrónica, hosting y dominios
+- SEO, social media, gráfica y merchandising
+- Instalaciones eléctricas y refrigeración industrial
 
----
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-# 🤖 Integración de Inteligencia Artificial
+**🛒 Comercial**
+- Catálogo de productos con búsqueda, orden y filtros
+- Calculadora de préstamos
+- Formulario de contacto por categoría y preguntas frecuentes
+- Accesos directos a WhatsApp y redes sociales
 
-Uno de los componentes principales del proyecto es la integración de un **asistente virtual basado en Inteligencia Artificial**.
+</td>
+<td valign="top">
 
-La solución utiliza **Ollama** para ejecutar un modelo local y generar respuestas contextualizadas para los visitantes.
+**🎨 Experiencia**
+- Diseño responsive (celular, tablet y PC)
+- Animaciones con Framer Motion y GSAP
+- Elementos 3D con Three.js / React Three Fiber
+- Carruseles, galerías y testimonios
 
-El asistente está configurado para comprender consultas relacionadas con los servicios de la empresa y orientar al usuario hacia la solución correspondiente.
+</td>
+</tr>
+</table>
 
-### 🧠 Funcionamiento
+<a id="asistente"></a>
 
-El flujo general es:
+## 🤖 Asistente virtual con IA
 
-```text
-Usuario
-   │
-   ▼
-Asistente Web
-   │
-   ▼
-API /api/chat
-   │
-   ├── Respuestas rápidas
-   │
-   ├── Respuestas locales
-   │
-   └── Ollama
-          │
-          ▼
-      Modelo de IA
-          │
-          ▼
-      Respuesta
+El sitio incluye un asistente que orienta al visitante hacia el servicio que necesita. Funciona con **Ollama**, así que el modelo corre en un servidor propio y las conversaciones no salen a servicios de terceros.
+
+```mermaid
+flowchart LR
+    U([Visitante]) --> W[Asistente web]
+    W --> A["POST /api/chat"]
+    A --> R{¿Pregunta conocida?}
+    R -- Sí --> Q[Respuesta rápida]
+    R -- No --> O[Ollama · llama3.2:1b]
+    O -- Sin respuesta a tiempo --> L[Respuesta local de respaldo]
+    O --> S[Respuesta generada]
 ```
 
-La API mantiene parte del contexto de conversación y limita la cantidad de mensajes enviados al modelo para controlar el procesamiento.
+- Solo envía al modelo los últimos mensajes de la conversación, para mantener las respuestas rápidas.
+- Si Ollama no responde dentro de `OLLAMA_TIMEOUT_MS`, el asistente contesta con respuestas locales y no deja al visitante sin atención.
 
-También existe un sistema de **fallback**, permitiendo entregar respuestas locales cuando el proveedor de IA no está disponible.
+<a id="arquitectura"></a>
 
----
+## 🏗️ Arquitectura
 
-# 🏗️ Arquitectura
-
-El proyecto utiliza una arquitectura dividida en diferentes capas:
-
-```text
-                    ┌──────────────────────┐
-                    │       Usuario        │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      Frontend        │
-                    │ React + TypeScript   │
-                    │        + Vite        │
-                    └──────────┬───────────┘
-                               │
-                ┌──────────────┴──────────────┐
-                │                             │
-                ▼                             ▼
-       ┌─────────────────┐          ┌─────────────────┐
-       │ Backend Express │          │ Serverless API  │
-       │   Node.js       │          │    Vercel       │
-       └────────┬────────┘          └────────┬────────┘
-                │                            │
-                ▼                            ▼
-       ┌─────────────────┐          ┌─────────────────┐
-       │      MySQL      │          │     Ollama      │
-       │    Database     │          │   AI / LLM      │
-       └─────────────────┘          └─────────────────┘
+```mermaid
+flowchart TB
+    U([Usuario]) --> F["Frontend<br/>React 19 + TypeScript + Vite"]
+    F -->|/api/chat| V["Función serverless<br/>api/chat.js (Vercel)"]
+    F -->|/productos| B["Backend<br/>Node.js + Express 5"]
+    V --> O[("Ollama<br/>modelo local")]
+    B --> O
+    B --> D[("MySQL<br/>tabla products")]
 ```
 
----
+| Carpeta | Contenido |
+|---|---|
+| `src/pages/` | Una página por sección institucional y por servicio |
+| `src/components/` | Navbar, footer, carruseles, galería, productos, testimonios, asistente |
+| `api/chat.js` | Función serverless del asistente (Vercel) |
+| `backend/index.js` | API Express: asistente y catálogo de productos con MySQL |
+| `vercel.json` | Reescrituras para `/api/*` y para las rutas de la SPA |
 
-# 🛠️ Stack Tecnológico
+<a id="tecnologias"></a>
 
-## Frontend
+## 🧰 Tecnologías
 
-* React 19
-* TypeScript
-* Vite
-* React Router
-* Bootstrap
-* Tailwind CSS
-* Framer Motion
-* GSAP
-* Three.js
-* React Three Fiber
-* React Icons
-* Lucide React
-* Swiper
-* React Slick
+| Capa | Herramientas |
+|---|---|
+| **Frontend** | React 19, TypeScript, Vite 7, React Router, Tailwind CSS, Bootstrap |
+| **Animación y 3D** | Framer Motion, GSAP, Three.js, React Three Fiber, Swiper |
+| **Backend** | Node.js, Express 5, MySQL2, Axios, dotenv, CORS |
+| **IA** | Ollama (modelo `llama3.2:1b` por defecto) |
+| **Despliegue** | Vercel (sitio + función serverless) |
 
-Las dependencias principales del frontend están definidas en `package.json`.
+<a id="ejecutar-en-local"></a>
 
-## Backend
+## 🚀 Ejecutar en local
 
-* Node.js
-* Express 5
-* CORS
-* dotenv
-* Axios
-* MySQL2
-
-El backend dispone de endpoints para funcionalidades de la plataforma y conexión con MySQL.
-
-## Base de datos
-
-* MySQL
-* MySQL2
-
-La aplicación utiliza variables de entorno para configurar la conexión a la base de datos.
-
-## Inteligencia Artificial
-
-* Ollama
-* Modelos LLM locales
-* API de Ollama
-* Contexto conversacional
-* Respuestas locales de respaldo
-
-## Deployment
-
-* Vercel
-* Serverless Functions
-* Vercel Rewrites
-
-El proyecto incluye configuración específica para enrutar las solicitudes `/api/*` mediante Vercel.
-
----
-
-# 📂 Estructura del proyecto
-
-```text
-PROYECTO-SOLUCIONES-INTEGRALES/
-│
-├── api/
-│   └── chat.js
-│
-├── backend/
-│   ├── index.js
-│   ├── package.json
-│   └── .env.example   (copiar como .env; el .env no se sube)
-│
-├── public/
-│
-├── src/
-│   ├── assets/
-│   ├── backups/
-│   │
-│   ├── components/
-│   │   ├── CircularGallery.tsx
-│   │   ├── LogoLoop.tsx
-│   │   ├── Productos.tsx
-│   │   ├── ScrollButton.tsx
-│   │   ├── SolucionesIntegralesJBSection.tsx
-│   │   ├── TestimoniosCarousel.tsx
-│   │   ├── VoiceflowChat.jsx
-│   │   ├── navbar.tsx
-│   │   └── footer.tsx
-│   │
-│   ├── lib/
-│   │
-│   ├── pages/
-│   │   ├── QuienesSomos.tsx
-│   │   ├── NuestroEquipo.tsx
-│   │   ├── DesarrolloDeSitiosWeb.tsx
-│   │   ├── DesarrolloDeSoftware.tsx
-│   │   ├── FacturacionElectronica.tsx
-│   │   ├── SoporteTecnico.tsx
-│   │   ├── RedesEInfrostructura.tsx
-│   │   ├── SeguridadInfromatica.tsx
-│   │   ├── ConsultoriaTI.tsx
-│   │   ├── Contacto.tsx
-│   │   └── ...
-│   │
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
-│
-├── package.json
-├── vite.config.ts
-├── tailwind.config.js
-├── vercel.json
-└── README.md
-```
-
-La estructura actual contiene una separación clara entre componentes reutilizables, páginas, API y backend.
-
----
-
-# ⚙️ Instalación
-
-## 1. Clonar el repositorio
+**Requisitos:** Node.js 20 o superior · MySQL (para el catálogo) · [Ollama](https://ollama.com) (para el asistente)
 
 ```bash
-git clone https://github.com/jaredaalarcon-dev/PROYECTO-SOLUCIONES-INTEGRALES.git
-```
-
-```bash
-cd PROYECTO-SOLUCIONES-INTEGRALES
-```
-
----
-
-## 2. Instalar dependencias del frontend
-
-```bash
+git clone https://github.com/jaredaalarcon-dev/PAGINA-WEB-SOLUCIONES-INTEGRALES.git
+cd PAGINA-WEB-SOLUCIONES-INTEGRALES
 npm install
-```
-
----
-
-## 3. Ejecutar el frontend
-
-```bash
 npm run dev
 ```
 
-La aplicación se ejecutará mediante el servidor de desarrollo de Vite.
+El sitio abre en `http://localhost:5173`.
 
----
-
-# ⚙️ Configuración del Backend
-
-Ingresar a:
+**Backend (opcional):**
 
 ```bash
 cd backend
-```
-
-Instalar dependencias:
-
-```bash
+cp .env.example .env      # completa tus datos; el .env nunca se sube
 npm install
+npm start                 # http://localhost:3006
 ```
 
-Ejecutar:
+**Modelo de IA:**
 
 ```bash
-npm start
+ollama pull llama3.2:1b
 ```
 
-El backend está configurado para ejecutarse mediante Node.js y Express.
+### Variables de entorno (`backend/.env`)
 
----
+| Variable | Para qué sirve | Valor por defecto |
+|---|---|---|
+| `PORT` | Puerto del backend | `3006` |
+| `DB_HOST` · `DB_USER` · `DB_PASSWORD` · `DB_NAME` | Conexión a MySQL | — |
+| `OLLAMA_BASE_URL` | Dirección de Ollama | `http://127.0.0.1:11434` |
+| `OLLAMA_MODEL` | Modelo a usar | `llama3.2:1b` |
+| `OLLAMA_TIMEOUT_MS` | Tiempo máximo de espera del modelo | `6000` |
 
-# 🔐 Variables de entorno
+### Scripts
 
-Las credenciales y configuraciones sensibles deben mantenerse fuera del repositorio.
+| Comando | Acción |
+|---|---|
+| `npm run dev` | Servidor de desarrollo |
+| `npm run build` | Compilación de producción en `dist/` |
+| `npm run preview` | Vista previa de la compilación |
+| `npm run lint` | Revisión con ESLint |
 
-Ejemplo:
+<a id="api"></a>
 
-```env
-PORT=3006
+## 📡 API
 
-DB_HOST=localhost
-DB_USER=usuario
-DB_PASSWORD=contraseña
-DB_NAME=base_de_datos
+| Método | Ruta | Descripción |
+|---|---|---|
+| `GET` | `/` | Estado del backend |
+| `POST` | `/api/chat` | Conversación con el asistente |
+| `GET` | `/productos` | Lista de productos desde MySQL |
 
-OLLAMA_BASE_URL=http://127.0.0.1:11434
-OLLAMA_MODEL=llama3.2:1b
-OLLAMA_TIMEOUT_MS=6000
-```
-
-> ⚠️ **Importante:** nunca publiques contraseñas, tokens, API keys o credenciales reales en GitHub.
-
----
-
-# 🤖 Configuración de Ollama
-
-Instala Ollama en el entorno donde se ejecutará el backend y asegúrate de tener disponible el modelo configurado.
-
-Por defecto, el proyecto contempla:
-
-```env
-OLLAMA_BASE_URL=http://127.0.0.1:11434
-OLLAMA_MODEL=llama3.2:1b
-```
-
-El backend utiliza el endpoint `/api/chat` de Ollama para generar las respuestas del asistente virtual.
-
----
-
-# 🧪 Scripts disponibles
-
-## Frontend
-
-```bash
-npm run dev
-```
-
-Inicia el servidor de desarrollo.
-
-```bash
-npm run build
-```
-
-Genera la versión de producción.
-
-```bash
-npm run lint
-```
-
-Ejecuta ESLint.
-
-```bash
-npm run preview
-```
-
-Previsualiza el build de producción.
-
-Estos scripts están definidos actualmente en `package.json`.
-
-## Backend
-
-```bash
-npm start
-```
-
-Inicia el servidor Express.
-
-```bash
-npm run dev
-```
-
-Ejecuta el backend en modo desarrollo.
-
----
-
-# 📡 API
-
-### POST `/api/chat`
-
-Endpoint utilizado por el asistente virtual.
-
-Ejemplo de solicitud:
+<details>
+<summary>Ejemplo de <code>POST /api/chat</code></summary>
 
 ```json
 {
   "messages": [
-    {
-      "from": "user",
-      "text": "Necesito una página web"
-    }
+    { "from": "user", "text": "Necesito una página web para mi negocio" }
   ]
 }
 ```
 
-La API procesa la conversación y puede responder mediante:
+</details>
 
-* Respuestas conocidas.
-* Respuestas rápidas.
-* Respuestas locales.
-* Modelo de Inteligencia Artificial mediante Ollama.
+<a id="seguridad"></a>
 
----
+## 🔐 Seguridad
 
-### GET `/productos`
+- Las credenciales viven solo en `backend/.env`, que está en `.gitignore`. El repositorio incluye `backend/.env.example` como plantilla.
+- El asistente usa un modelo local: las conversaciones no se envían a proveedores externos de IA.
+- Si encuentras un problema de seguridad, escríbeme por [LinkedIn](https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/) en lugar de abrir un issue público.
 
-Endpoint del backend utilizado para consultar productos almacenados en MySQL.
+## 🗺️ Próximas mejoras
 
-```http
-GET /productos
-```
+- [ ] Optimizar imágenes y tiempos de carga
+- [ ] Pruebas automatizadas
+- [ ] Mejoras de accesibilidad
+- [ ] Panel para administrar el catálogo de productos
 
-La implementación actual consulta la tabla `products`.
+<a id="equipo"></a>
 
----
+## 👥 Equipo
 
-# 📱 Diseño Responsive
-
-La interfaz está desarrollada para adaptarse a diferentes tamaños de pantalla, utilizando componentes y estilos orientados a dispositivos móviles, tablets y desktop.
-
----
-
-# 🎨 Componentes destacados
-
-Entre los componentes desarrollados se encuentran:
-
-* Navbar
-* Footer
-* Carruseles
-* Galerías
-* Botones de navegación
-* Animaciones
-* Testimonios
-* Productos
-* Secciones corporativas
-* Asistente virtual
-* Elementos interactivos
-
-La carpeta `src/components` contiene actualmente componentes específicos para estas funcionalidades.
-
----
-
-# 📈 Estado del proyecto
-
-**Estado:** 🟢 Activo / En desarrollo
-
-El proyecto continúa evolucionando con nuevas funcionalidades, mejoras visuales, optimización de componentes e integración de nuevas soluciones tecnológicas.
-
----
-
-# 🔮 Próximas mejoras
-
-Algunas mejoras que pueden incorporarse:
-
-* [ ] Optimización del rendimiento.
-* [ ] Mejoras adicionales de accesibilidad.
-* [ ] Pruebas automatizadas.
-* [ ] Documentación técnica ampliada.
-* [ ] Mejoras en observabilidad y manejo de errores.
-* [ ] Mayor cobertura de endpoints.
-* [ ] Mejoras en la integración de IA.
-* [ ] Optimización de la experiencia móvil.
-
----
-
-# 👥 Equipo
-
-Proyecto desarrollado en equipo durante las prácticas en **Soluciones Integrales JB S.A.C.**
-El repositorio original es [CARLOSYR18/soluciones-integrales-](https://github.com/CARLOSYR18/soluciones-integrales-); este es una copia mantenida por Jared.
+Proyecto desarrollado en equipo durante las prácticas en **Soluciones Integrales JB S.A.C.**<br>
+El repositorio original es [CARLOSYR18/soluciones-integrales-](https://github.com/CARLOSYR18/soluciones-integrales-); esta copia la mantiene Jared.
 
 | Integrante | GitHub |
 |---|---|
@@ -508,13 +242,15 @@ El repositorio original es [CARLOSYR18/soluciones-integrales-](https://github.co
 | RashkLeak | [@RashkLeak](https://github.com/RashkLeak) |
 | Andrés Salinas | — |
 
-### Contacto de quien mantiene este repositorio
+<div align="center">
 
-**Jared Alonso Arroyo Alarcón** · Software Engineer | Full Stack Developer | AI
+<br>
 
-🔗 GitHub: https://github.com/jaredaalarcon-dev
-🔗 LinkedIn: https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/
-🔗 Empresa: https://solucionesintegralesjb.com/
+**Jared Alonso Arroyo Alarcón** · Software Engineer · Full Stack · IA
 
----
+<a href="https://github.com/jaredaalarcon-dev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-jaredaalarcon--dev-181717?style=flat-square&logo=github"></a>
+<a href="https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Jared%20Arroyo-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 
+<sub>[Volver arriba ↑](#inicio)</sub>
+
+</div>
