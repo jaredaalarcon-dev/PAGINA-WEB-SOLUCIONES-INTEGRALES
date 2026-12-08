@@ -216,7 +216,7 @@ PROYECTO-SOLUCIONES-INTEGRALES/
 ├── backend/
 │   ├── index.js
 │   ├── package.json
-│   └── .env
+│   └── .env.example   (copiar como .env; el .env no se sube)
 │
 ├── public/
 │
@@ -494,20 +494,27 @@ Algunas mejoras que pueden incorporarse:
 
 ---
 
-# 👨‍💻 Autor
+# 👥 Equipo
 
-### Jared Alonso Arroyo Alarcon
+Proyecto desarrollado en equipo durante las prácticas en **Soluciones Integrales JB S.A.C.**
+El repositorio original es [CARLOSYR18/soluciones-integrales-](https://github.com/CARLOSYR18/soluciones-integrales-); este es una copia mantenida por Jared.
 
-**Software Engineer | Full Stack Developer | AI**
+| Integrante | GitHub |
+|---|---|
+| Carlos Daniel Yamacacho | [@CARLOSYR18](https://github.com/CARLOSYR18) |
+| Nicolás Meza Pastor | — |
+| Jared Alonso Arroyo Alarcón | [@jaredaalarcon-dev](https://github.com/jaredaalarcon-dev) |
+| runner349 | [@runner349](https://github.com/runner349) |
+| RashkLeak | [@RashkLeak](https://github.com/RashkLeak) |
+| Andrés Salinas | — |
 
-🔗 GitHub:
-https://github.com/jaredaalarcon-dev
+### Contacto de quien mantiene este repositorio
 
-🔗 LinkedIn:
-https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/
+**Jared Alonso Arroyo Alarcón** · Software Engineer | Full Stack Developer | AI
 
-🔗 Pagina Web:
-https://solucionesintegralesjb.com/
+🔗 GitHub: https://github.com/jaredaalarcon-dev
+🔗 LinkedIn: https://www.linkedin.com/in/jared-alonso-arroyo-alarcon-b95993399/
+🔗 Empresa: https://solucionesintegralesjb.com/
 
 ---
 
